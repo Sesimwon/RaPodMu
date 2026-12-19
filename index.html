@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>라팟뮤 (RaPodMu) — 라디오 · 팟캐스트 · 음악 플레이어</title>
+  <meta name="description" content="국내외 라디오, 팟캐스트, 내 음악을 한 앱에서. 싱크 가사, 18밴드 이퀄라이저, USB DAC, 안드로이드 오토까지 지원하는 올인원 오디오 플레이어 라팟뮤." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="라팟뮤 (RaPodMu) — 라디오 · 팟캐스트 · 음악 플레이어" />
+  <meta property="og:description" content="국내외 라디오, 팟캐스트, 내 음악을 한 앱에서. 싱크 가사와 18밴드 이퀄라이저까지." />
+  <meta property="og:image" content="https://sesimwon.github.io/RaPodMu/assets/feature.png" />
+  <meta property="og:url" content="https://sesimwon.github.io/RaPodMu/" />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <link rel="apple-touch-icon" href="assets/icon.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#top">
+        <img src="assets/icon.png" alt="RaPodMu" />
+        <span>라팟뮤</span>
+        <span class="brand-sub">RaPodMu</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#features" data-i18n="nav_features">주요 기능</a>
+        <a href="#screens" data-i18n="nav_screens">화면 미리보기</a>
+        <a href="#sound" data-i18n="nav_sound">음향 · 요금</a>
+        <a href="#faq" data-i18n="nav_faq">자주 묻는 질문</a>
+        <a href="privacy.html" data-i18n="nav_privacy">개인정보처리방침</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="langBtn" type="button" aria-label="Switch language">EN</button>
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle theme">☀️</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="badge">
+            <span class="badge-dot"></span>
+            <span data-i18n="hero_badge">Android · 안드로이드 오토 지원</span>
+          </div>
+          <h1 data-i18n="hero_title">
+            라디오, 팟캐스트, 내 음악을<br />
+            <span class="gradient-text">하나의 앱에서.</span>
+          </h1>
+          <p class="hero-desc" data-i18n="hero_desc">
+            국내외 라디오를 듣다가 구독한 팟캐스트로, 다시 휴대폰에 담아 둔 고음질 음악으로.
+            싱크 가사와 18밴드 이퀄라이저까지 갖춘 가볍고 단단한 올인원 오디오 플레이어입니다.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.rapodca.app" target="_blank" rel="noopener noreferrer">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M3.6 2.3c-.4.4-.6 1-.6 1.8v15.8c0 .8.2 1.4.6 1.8l.1.1 8.9-8.9v-.2L3.7 2.2l-.1.1zm11.9 11.9-3-3v-.2l3-3 .1.1 3.5 2c1 .6 1 1.5 0 2.1l-3.5 2-.1 0zm-11.4 7.7 9.1-9.1 2.2 2.2-10.3 5.9c-.4.2-.8.5-1 1zm0-19.8c.2.5.6.8 1 1l10.3 5.9-2.2 2.2-9.1-9.1z"/>
+              </svg>
+              <span data-i18n="cta_play">Google Play에서 만나보기</span>
+            </a>
+            <a class="btn btn-secondary" href="#features" data-i18n="cta_more">기능 살펴보기</a>
+          </div>
+          <div class="pill-list">
+            <span class="pill" data-i18n="pill_1">회원가입 · 로그인 없음</span>
+            <span class="pill" data-i18n="pill_2">18밴드 그래픽 EQ</span>
+            <span class="pill" data-i18n="pill_3">실시간 싱크 가사</span>
+            <span class="pill" data-i18n="pill_4">₩990 영구 광고 제거</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="phone-stage" id="heroStage" title="클릭해서 크게 보기">
+            <img id="heroImg" src="assets/screen_1.png" alt="라팟뮤 싱크 가사 화면" />
+          </div>
+          <div class="stage-tabs" role="tablist" aria-label="미리보기 화면 선택">
+            <button class="stage-tab active" data-shot="0" data-i18n="tab_lyrics">싱크 가사</button>
+            <button class="stage-tab" data-shot="1" data-i18n="tab_music">음악</button>
+            <button class="stage-tab" data-shot="2" data-i18n="tab_radio">라디오</button>
+            <button class="stage-tab" data-shot="3" data-i18n="tab_podcast">팟캐스트</button>
+            <button class="stage-tab" data-shot="4" data-i18n="tab_eq">18밴드 EQ</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">ALL-IN-ONE AUDIO</span>
+          <h2 data-i18n="feat_heading">듣는 즐거움에 필요한 모든 기능</h2>
+          <p data-i18n="feat_sub">앱을 번갈아 열 필요 없이, 매일 듣는 모든 오디오를 하나의 깔끔한 화면에 담았습니다.</p>
+        </div>
+
+        <div class="bento">
+          <article class="card reveal">
+            <div class="card-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"/><path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5"/><circle cx="12" cy="12" r="2"/><path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5"/><path d="M19.1 4.9C23 8.8 23 15.1 19.1 19"/></svg>
+            </div>
+            <h3 data-i18n="f_radio_t">국내외 라디오 & 알람</h3>
+            <p data-i18n="f_radio_d">수도권부터 지역 방송, 해외 장르별 음악 방송까지 한 번에 탐색하고 즐겨찾기로 정리합니다.</p>
+            <ul class="feature-list">
+              <li data-i18n="f_radio_1">국내 지상파·지역 라디오 지역별 분류</li>
+              <li data-i18n="f_radio_2">전 세계 라디오 검색 (Radio Browser) 및 주소 직접 추가</li>
+              <li data-i18n="f_radio_3">원하는 시간에 좋아하는 라디오로 깨워 주는 알람</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg>
+            </div>
+            <h3 data-i18n="f_pod_t">팟캐스트 구독 & 이어 듣기</h3>
+            <p data-i18n="f_pod_d">관심 있는 팟캐스트를 검색해 구독하고, 중단한 위치부터 매끄럽게 이어 들을 수 있습니다.</p>
+            <ul class="feature-list">
+              <li data-i18n="f_pod_1">Apple 팟캐스트 공개 검색 및 RSS 직접 구독</li>
+              <li data-i18n="f_pod_2">회차별 이어 듣기 위치 자동 기억</li>
+              <li data-i18n="f_pod_3">0.75~2배 속도 조절 · 15초 뒤로 · 30초 앞으로</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+            </div>
+            <h3 data-i18n="f_music_t">로컬 음악 플레이어</h3>
+            <p data-i18n="f_music_d">휴대폰에 소장한 음악 파일을 빠르고 정갈하게 정리하고 끊김 없이 재생합니다.</p>
+            <ul class="feature-list">
+              <li data-i18n="f_music_1">MP3, FLAC, WAV, AAC, OGG, OPUS 폭넓은 포맷 지원</li>
+              <li data-i18n="f_music_2">곡·앨범·아티스트·장르·폴더별 보관함 & 드래그 재생목록</li>
+              <li data-i18n="f_music_3">갭리스 재생, 부드러운 크로스페이드, 구간(A-B) 반복</li>
+            </ul>
+          </article>
+
+          <article class="card card-wide reveal">
+            <div class="card-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16"/><path d="M4 12h10"/><path d="M4 18h14"/><circle cx="19" cy="12" r="2"/></svg>
+            </div>
+            <h3 data-i18n="f_lyrics_t">노래에 맞춰 흐르는 싱크 가사 & 직접 싱크 제작</h3>
+            <p data-i18n="f_lyrics_d">가사를 보기만 하는 것을 넘어, 원할 때 찾고 0.1초 단위로 맞추거나 탭해서 직접 만들 수 있습니다.</p>
+            <ul class="feature-list two-col-list">
+              <li data-i18n="f_lyrics_1">.lrc 파일, 지정 가사 폴더, 음악 내장 가사 태그 지원</li>
+              <li data-i18n="f_lyrics_2">버튼을 누를 때만 LRCLIB에서 싱크 가사 검색 후 기기 저장</li>
+              <li data-i18n="f_lyrics_3">노래를 들으며 탭해서 직접 .lrc 싱크 제작 · 0.1초 미세 조정</li>
+              <li data-i18n="f_lyrics_4">잠금화면 · 알림 · 안드로이드 오토에 현재 가사 한 줄 표시</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg>
+            </div>
+            <h3 data-i18n="f_auto_t">안드로이드 오토 & 편의 기능</h3>
+            <p data-i18n="f_auto_d">운전 중에도, 잠들기 전에도 손쉽게 제어할 수 있도록 설계했습니다.</p>
+            <ul class="feature-list">
+              <li data-i18n="f_auto_1">안드로이드 오토로 차량에서 즐겨찾기·방송·음악 선택</li>
+              <li data-i18n="f_auto_2">예약 종료 타이머 (시간 지정 또는 지금 곡 끝나면)</li>
+              <li data-i18n="f_auto_3">무음 구간 건너뛰기 · 음정 유지 배속 · 이어폰 버튼 재개</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="screens">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">SCREENSHOTS</span>
+          <h2 data-i18n="scr_heading">군더더기 없이 직관적인 인터페이스</h2>
+          <p data-i18n="scr_sub">각 화면을 클릭하면 크게 확대해서 살펴볼 수 있습니다. 다크 모드와 라이트 모드를 모두 지원합니다.</p>
+        </div>
+
+        <div class="gallery reveal">
+          <div class="shot-card" data-shot="0">
+            <img src="assets/screen_1.png" alt="싱크 가사 화면" loading="lazy" />
+            <div class="shot-caption" data-i18n="tab_lyrics">싱크 가사</div>
+          </div>
+          <div class="shot-card" data-shot="1">
+            <img src="assets/screen_2.png" alt="음악 플레이어 화면" loading="lazy" />
+            <div class="shot-caption" data-i18n="tab_music">음악</div>
+          </div>
+          <div class="shot-card" data-shot="2">
+            <img src="assets/screen_3.png" alt="라디오 화면" loading="lazy" />
+            <div class="shot-caption" data-i18n="tab_radio">라디오</div>
+          </div>
+          <div class="shot-card" data-shot="3">
+            <img src="assets/screen_4.png" alt="팟캐스트 화면" loading="lazy" />
+            <div class="shot-caption" data-i18n="tab_podcast">팟캐스트</div>
+          </div>
+          <div class="shot-card" data-shot="4">
+            <img src="assets/screen_5.png" alt="18밴드 이퀄라이저 화면" loading="lazy" />
+            <div class="shot-caption" data-i18n="tab_eq">18밴드 EQ</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sound" class="section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">AUDIOPHILE & TRANSPARENCY</span>
+          <h2 data-i18n="snd_heading">프로급 음향 엔진, 부담 없는 이용 방식</h2>
+          <p data-i18n="snd_sub">이어폰부터 외장 USB DAC까지 내 귀에 딱 맞게 튜닝하고, 개인정보 걱정 없이 사용하세요.</p>
+        </div>
+
+        <div class="highlight-grid">
+          <div class="card reveal">
+            <h3 data-i18n="snd_card_t">32비트 오디오 파이프라인 & 18밴드 EQ</h3>
+            <p data-i18n="snd_card_d">
+              단순한 5밴드 이퀄라이저를 넘어, 세밀한 18밴드 그래픽 EQ와 프리앰프, 나만의 프리셋 저장을 제공합니다.
+              라디오·팟캐스트에도 음향 효과를 함께 적용할 수 있습니다.
+            </p>
+            <div class="spec-chips">
+              <span class="spec-chip">18-Band Graphic EQ</span>
+              <span class="spec-chip">32-bit Float</span>
+              <span class="spec-chip">USB DAC Bit-Perfect (Android 14+)</span>
+              <span class="spec-chip">ReplayGain + Anti-Clip</span>
+              <span class="spec-chip" data-i18n="spec_bass">저음 강조 · 스테레오 · 리버브</span>
+              <span class="spec-chip">AndroidX Media3</span>
+            </div>
+          </div>
+
+          <div class="card price-box reveal">
+            <h3 data-i18n="price_t">무료 사용 · 원할 때만 평생 광고 제거</h3>
+            <p data-i18n="price_d">
+              라팟뮤의 모든 오디오 기능은 회원가입 없이 무료로 이용할 수 있습니다.
+              하단 배너 광고마저 없애고 싶다면, 설정에서 단 한 번의 결제로 영구 제거하세요.
+            </p>
+            <div class="price-tag">
+              <strong>₩990</strong>
+              <span data-i18n="price_unit">1회 결제 · 구독 없음 · 기기 변경 시 복원</span>
+            </div>
+            <ul class="feature-list">
+              <li data-i18n="priv_1">회원가입·로그인 없음, 개인정보를 수집하는 자체 서버 없음</li>
+              <li data-i18n="priv_2">재생 기록, 재생목록, 가사, 설정은 내 휴대폰 안에만 저장</li>
+              <li data-i18n="priv_3">Google Play 결제로 안전하게 처리 및 언제든 구매 복원</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2 data-i18n="faq_heading">자주 묻는 질문</h2>
+        </div>
+
+        <div class="faq-list reveal">
+          <div class="faq-item">
+            <button class="faq-q" type="button">
+              <span data-i18n="q1">화면을 끄면 라디오나 음악이 멈추는데 어떻게 해결하나요?</span>
+              <span class="plus">+</span>
+            </button>
+            <div class="faq-a"><div class="faq-a-inner" data-i18n="a1">
+              휴대폰의 배터리 절전 기능이 백그라운드 앱을 종료하는 경우입니다. 라팟뮤의 <strong>설정 &gt; 백그라운드 재생</strong> 메뉴를 눌러 배터리 최적화를 '제한 없음'으로 바꿔 주시면 화면이 꺼져도 안정적으로 계속 재생됩니다.
+            </div></div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button">
+              <span data-i18n="q2">광고 제거(₩990)는 매달 결제되는 구독인가요?</span>
+              <span class="plus">+</span>
+            </button>
+            <div class="faq-a"><div class="faq-a-inner" data-i18n="a2">
+              아니요, <strong>단 1회 영구 결제</strong>입니다. 한 번 구매하면 하단 배너 광고가 평생 표시되지 않으며, 앱을 재설치하거나 휴대폰을 바꿔도 같은 Google 계정으로 로그인하면 자동으로(또는 설정의 '구매 내역 복원' 버튼으로) 복원됩니다.
+            </div></div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button">
+              <span data-i18n="q3">가사는 어떤 방식으로 불러오나요?</span>
+              <span class="plus">+</span>
+            </button>
+            <div class="faq-a"><div class="faq-a-inner" data-i18n="a3">
+              ① 직접 만들거나 불러온 가사 ② 음악 파일 옆의 같은 이름 .lrc 파일 ③ 설정에서 연결한 가사 폴더 ④ 음악 파일 내장 가사 태그 순으로 자동 표시합니다. 인터넷(LRCLIB) 검색은 사용자가 '가사 찾기' 버튼을 눌렀을 때만 동작하며, 찾은 가사는 휴대폰에만 저장됩니다.
+            </div></div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button">
+              <span data-i18n="q4">라팟뮤는 어떤 안드로이드 버전에서 사용할 수 있나요?</span>
+              <span class="plus">+</span>
+            </button>
+            <div class="faq-a"><div class="faq-a-inner" data-i18n="a4">
+              Android 8.0 (API 26) 이상에서 사용할 수 있으며, 최신 Android 16 환경과 Android Auto를 정식 지원합니다. USB DAC 비트 퍼펙트 출력은 Android 14 이상 및 지원 기기에서 동작합니다.
+            </div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="final-cta reveal">
+          <h2 data-i18n="cta2_t">지금 바로 라팟뮤로 들어보세요</h2>
+          <p data-i18n="cta2_d">라디오, 팟캐스트, 그리고 내 음악 보관함까지. 가볍고 깊은 소리 경험을 Android에서 만나보세요.</p>
+          <a class="btn btn-white" href="https://play.google.com/store/apps/details?id=com.rapodca.app" target="_blank" rel="noopener noreferrer" data-i18n="cta2_btn">
+            Google Play로 이동
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <strong>라팟뮤 (RaPodMu)</strong> · Made by <a href="https://github.com/Sesimwon" target="_blank" rel="noopener noreferrer"><strong>Sesimwon</strong></a>
+        </div>
+        <div class="footer-links">
+          <a href="privacy.html" data-i18n="nav_privacy">개인정보처리방침</a>
+          <a href="https://play.google.com/store/apps/details?id=com.rapodca.app" target="_blank" rel="noopener noreferrer">Google Play</a>
+          <a href="https://github.com/Sesimwon/RaPodMu" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="mailto:rbaseballmanager@gmail.com" data-i18n="footer_contact">문의하기</a>
+        </div>
+      </div>
+      <p class="disclaimer" data-i18n="disclaimer">
+        ※ 라디오 방송과 팟캐스트, 가사의 저작권은 각 방송사·제작자·권리자에게 있습니다. 라팟뮤는 각 방송사와 제휴한 공식 앱이 아니며, 공개된 스트리밍 및 검색 API를 통해 재생합니다.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="스크린샷 확대 보기">
+    <div class="lightbox-inner">
+      <img id="lbImg" src="" alt="" />
+      <div class="lightbox-bar">
+        <button class="lightbox-btn" id="lbPrev" type="button" aria-label="이전">‹</button>
+        <span id="lbLabel"></span>
+        <button class="lightbox-btn" id="lbNext" type="button" aria-label="다음">›</button>
+        <button class="lightbox-btn" id="lbClose" type="button" aria-label="닫기">✕</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
